@@ -1,0 +1,4 @@
+torch>=2.3
+imageio>=2.34
+imageio-ffmpeg>=0.5
+gradio>=5.0
