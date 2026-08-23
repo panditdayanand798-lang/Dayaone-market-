@@ -1,0 +1,23 @@
+model:
+  channels: 4
+  hidden: 128
+  layers: 6
+  text_dim: 768
+
+training:
+  batch_size: 2
+  learning_rate: 0.0001
+  steps: 100000
+  frames: 8
+  height: 32
+  width: 32
+  mixed_precision: true
+
+checkpoint:
+  directory: video_generator/checkpoints
+  save_every: 1000
+
+data:
+  captions_file: data/captions.jsonl
+  video_root: data/videos
+  license_required: true
