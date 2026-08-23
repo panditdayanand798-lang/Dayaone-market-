@@ -1,0 +1,25 @@
+model:
+  name: DayaVideo-V3
+  in_channels: 4
+  hidden: 128
+  text_dim: 768
+  depth: 8
+  attention_heads: 4
+  latent_frames: 16
+  latent_height: 32
+  latent_width: 32
+
+training:
+  precision: bf16
+  batch_size: 1
+  gradient_accumulation: 8
+  learning_rate: 0.0001
+  max_steps: 100000
+  checkpoint_every: 1000
+  dataset_license: "licensed-or-public-domain-only"
+
+future:
+  distributed: fsdp
+  scheduler: flow-matching
+  ema: true
+  temporal_consistency_loss: true
